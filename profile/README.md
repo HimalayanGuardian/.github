@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Optional: Upload a 1280x320 dark banner to .github/assets/banner.png -->
-  <img src="../assets/banner.png" alt="Himalayan Guardian Nepal" width="100%" />
+  <img src="../himalayan-guardian-logo.png" alt="Himalayan Guardian Nepal" width="10%" />
 
   <h1>Himalayan Guardian Nepal</h1>
   <p>
